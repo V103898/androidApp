@@ -1,0 +1,12 @@
+app/
+├── src/main/
+├── build.gradle.kts
+core/
+├── network/
+├── database/
+├── di/
+features/
+├── auth/
+├── home/
+├── favorites/
+├── account/
